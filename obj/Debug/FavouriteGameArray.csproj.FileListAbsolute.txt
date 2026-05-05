@@ -1,0 +1,7 @@
+C:\Users\NW MALULEKE\OneDrive\Documents\My Codes 25\C#\FavouriteGameArray\bin\Debug\FavouriteGameArray.exe.config
+C:\Users\NW MALULEKE\OneDrive\Documents\My Codes 25\C#\FavouriteGameArray\bin\Debug\FavouriteGameArray.exe
+C:\Users\NW MALULEKE\OneDrive\Documents\My Codes 25\C#\FavouriteGameArray\bin\Debug\FavouriteGameArray.pdb
+C:\Users\NW MALULEKE\OneDrive\Documents\My Codes 25\C#\FavouriteGameArray\obj\Debug\FavouriteGameArray.csproj.AssemblyReference.cache
+C:\Users\NW MALULEKE\OneDrive\Documents\My Codes 25\C#\FavouriteGameArray\obj\Debug\FavouriteGameArray.csproj.CoreCompileInputs.cache
+C:\Users\NW MALULEKE\OneDrive\Documents\My Codes 25\C#\FavouriteGameArray\obj\Debug\FavouriteGameArray.exe
+C:\Users\NW MALULEKE\OneDrive\Documents\My Codes 25\C#\FavouriteGameArray\obj\Debug\FavouriteGameArray.pdb
